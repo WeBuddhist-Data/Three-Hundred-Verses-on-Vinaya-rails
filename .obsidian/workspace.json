@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02-transcluded.md",
+                "file": "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 TOC notes.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02-transcluded"
+              "title": "འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 TOC notes"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 217.05478286743164
+    "width": 315.9311866760254
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -203,6 +203,9 @@
   },
   "active": "e6438c705cd2a842",
   "lastOpenFiles": [
+    "1-SOURCES/Text/འདུལ་བ་སུམ་བརྒྱ་པ།.md",
+    "1-SOURCES/Commentaries/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02.md",
+    "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02-transcluded.md",
     "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 transclusion notes.md",
     "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 TOC Tree.md",
     "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 transclusion notes.md.tmp.9140.34725161d6f7",
@@ -211,7 +214,6 @@
     "0-INBOX/temp/TX-odldan/yEF9BbqP",
     "0-INBOX/temp/TX-odldan/check.pl",
     "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ། དུམ་བུ།.md",
-    "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02-transcluded.md",
     "0-INBOX/temp/TX-odldan/4G0OjlbT",
     "0-INBOX/temp/TX-odldan/sDWeI2z7",
     "0-INBOX/temp/TX-odldan/build.pl",
@@ -219,11 +221,9 @@
     "0-INBOX/temp/TX-odldan/cuts.tsv",
     "0-INBOX/temp/TX-odldan/root-snapshot.md",
     "0-INBOX/temp/TX-odldan/comm-snapshot.md",
-    "1-SOURCES/Commentaries/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02.md",
     "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 TOC notes.md",
     "0-INBOX/temp/TOC-odldan/brief.md",
     "0-INBOX/temp/TOC-odldan/source-snapshot.md",
-    "1-SOURCES/Text/འདུལ་བ་སུམ་བརྒྱ་པ།.md",
     "1-SOURCES/Commentaries/འདུལ་བ་སུམ་བརྒྱ་པ་རྩ་བ་བོད་02.md",
     "README.md",
     "gemini-scribe/Prompts/example-expert.md",
