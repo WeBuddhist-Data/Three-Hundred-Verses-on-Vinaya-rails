@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02.md",
+                "file": "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 TOC Tree.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02"
+              "title": "འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 TOC Tree"
             }
           }
         ]
@@ -204,22 +204,27 @@
   },
   "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 transclusion notes.md",
+    "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 transclusion notes.md.tmp.9140.34725161d6f7",
+    "0-INBOX/temp/TX-odldan/toc.pl",
+    "0-INBOX/temp/TX-odldan/at.tsv",
+    "0-INBOX/temp/TX-odldan/yEF9BbqP",
+    "0-INBOX/temp/TX-odldan/check.pl",
+    "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ། དུམ་བུ།.md",
+    "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02-transcluded.md",
+    "0-INBOX/temp/TX-odldan/4G0OjlbT",
+    "0-INBOX/temp/TX-odldan/sDWeI2z7",
+    "0-INBOX/temp/TX-odldan/build.pl",
+    "0-INBOX/temp/TX-odldan/review.txt",
+    "0-INBOX/temp/TX-odldan/cuts.tsv",
+    "0-INBOX/temp/TX-odldan/root-snapshot.md",
+    "0-INBOX/temp/TX-odldan/comm-snapshot.md",
+    "1-SOURCES/Commentaries/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02.md",
     "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 TOC notes.md",
-    "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 TOC notes.md.tmp.9140.ee3a1cb16b67",
     "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 TOC Tree.md",
-    "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02",
-    "0-INBOX/temp/TOC-odldan/build.pl",
-    "0-INBOX/temp/TOC-odldan/out-C.tsv",
-    "0-INBOX/temp/TOC-odldan/out-B.tsv",
-    "0-INBOX/temp/TOC-odldan/out-B.tsv.tmp.9140.9bb639210dcc",
-    "0-INBOX/temp/TOC-odldan/out-D.tsv",
-    "0-INBOX/temp/TOC-odldan/JGTaGSVA",
-    "0-INBOX/temp/TOC-odldan/out-A.tsv",
-    "0-INBOX/temp/TOC-odldan/D-text.txt",
     "0-INBOX/temp/TOC-odldan/brief.md",
     "0-INBOX/temp/TOC-odldan/source-snapshot.md",
     "1-SOURCES/Text/འདུལ་བ་སུམ་བརྒྱ་པ།.md",
-    "1-SOURCES/Commentaries/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02.md",
     "1-SOURCES/Commentaries/འདུལ་བ་སུམ་བརྒྱ་པ་རྩ་བ་བོད་02.md",
     "README.md",
     "gemini-scribe/Prompts/example-expert.md",
@@ -234,11 +239,6 @@
     "4-SYSTEM/Skills/section-summary-raw/SKILL.md",
     "4-SYSTEM/Skills/root-text-frontmatter/SKILL.md",
     "4-SYSTEM/Skills/reference-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/property-creator/SKILL.md",
-    "4-SYSTEM/Skills/json-to-source-text/SKILL.md",
-    "4-SYSTEM/Skills/local-wiki-article/SKILL.md",
-    "4-SYSTEM/Skills/json-to-commentary/SKILL.md",
-    "4-SYSTEM/Skills/glossary-select/SKILL.md",
-    "4-SYSTEM/Skills/interlinear-gloss/SKILL.md"
+    "4-SYSTEM/Skills/property-creator/SKILL.md"
   ]
 }
