@@ -1,0 +1,12 @@
+1	སྐབས་འབྱེད་པ	L10	L42	ཞེས་བྱ་བ་ལ་སོགས་པ་སྐབས་འབྱེད་པ་ཡིན་ནོ	L	opening part before chapter 1; the text's own label for the opening verse, not an announced division
+1	སྲོག་གཅོད་པ་སྤོང་བ་སྟེ་དང་པོ	L46	L442	འགྲེལ་པ་ལས་སྲོག་གཅོད་པ་སྤོང་བ་སྟེ་དང་པོ་རྫོགས་སོ	H	chapter 1; colophon wording (it names the topic). If the opening row is dropped, chapter 1 begins at L10
+2	ངེས་པར་འབྱུང་བའི་ཚུལ་ཁྲིམས་ཀྱི་རང་བཞིན	L46	L56	ཞེས་བྱ་བས་ངེས་པར་འབྱུང་བའི་ཚུལ་ཁྲིམས་ཀྱི་རང་བཞིན་སྟོན་ཏེ	M	named after the verse as what it teaches
+2	ངེས་པར་འབྱུང་བའི་ཚུལ་ཁྲིམས་ཀྱི་སོ་སོའི་མཚན་ཉིད	L60	L60	ད་ནི་ངེས་པར་འབྱུང་བའི་ཚུལ་ཁྲིམས་ཀྱི་སོ་སོའི་མཚན་ཉིད་བརྗོད་པར་བྱ་བའི་ཕྱིར	H	its scope probably runs beyond chapter 1
+3	སྤྱིར་བཏང་བ	L62	L108	དེ་ལྟར་སྤྱིར་བཏང་བ་རྣམས་བཤད་ནས	H	announced at L60, closed at L108
+3	མཚན་ཉིད	L110	L108	དེ་ལྟར་སྤྱིར་བཏང་བ་རྣམས་བཤད་ནས། མཚན་ཉིད་རྣམས་བཤད་པར་བྱ་སྟེ	H	
+4	གསོད་པ་ལས་བྱུང་བའི་ལྷག་མ་མེད་པའི་ལྟུང་བ	L110	L216	གསོད་པ་ལས་བྱུང་བའི་ལྷག་མ་མེད་པའི་ལྟུང་བ་བཤད་ཟིན་ཏོ	M	named by its closing statement; placement under མཚན་ཉིད judged
+5	གསོད་པའི་ཡན་ལག	L179	L177	ད་ནི་གསོད་པའི་ཡན་ལག་རྣམས་རྣམ་པར་དབྱེ་བར་བྱའོ	H	
+4	ལྷག་མ་དང་བཅས་པ	L216	L216	ལྷག་མ་དང་བཅས་པ་བསྟན་པར་བྱ་སྟེ	M	explicit pair with the row ལྷག་མ་མེད་པ; level judged
+5	ཆུའི་སྐབས	L224	L312	ཆུའི་སྐབས་ཡིན་པའི་ཕྱིར་འདིར་བསྟན་ཏོ	M	the text calls the current context the water section; start line judged
+6	ཆུ་ཚགས་མེད་པར་འགྲོ་བ	L270	L296	ཆོ་ག་འདི་ནི་ཆུ་ཚགས་མེད་པར་འགྲོ་བ་ལ་བསྟན་པ་ཡིན་ནོ	L	closing remark on one procedure; start line judged
+4	སྲོག་གཅོད་པའི་ཕྱོགས་དང་མཐུན་པ	L379	L377	ད་ནི་སྲོག་གཅོད་པའི་ཕྱོགས་དང་མཐུན་པ་བཤད་པར་བྱའོ	M	announced explicitly after the མཐར་འགྱུར་བ and ཉེས་བྱས are closed; level judged

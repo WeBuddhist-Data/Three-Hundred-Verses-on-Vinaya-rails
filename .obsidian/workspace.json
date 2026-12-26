@@ -185,7 +185,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -196,27 +197,33 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "gemini-scribe:Gemini Scribe: Agent Mode": false,
+      "footnote-list:Open footnote list": false
     }
   },
-  "active": "e6438c705cd2a842",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 TOC notes.md",
+    "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 TOC notes.md.tmp.9140.ee3a1cb16b67",
+    "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 TOC Tree.md",
+    "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02",
+    "0-INBOX/temp/TOC-odldan/build.pl",
+    "0-INBOX/temp/TOC-odldan/out-C.tsv",
+    "0-INBOX/temp/TOC-odldan/out-B.tsv",
+    "0-INBOX/temp/TOC-odldan/out-B.tsv.tmp.9140.9bb639210dcc",
+    "0-INBOX/temp/TOC-odldan/out-D.tsv",
+    "0-INBOX/temp/TOC-odldan/JGTaGSVA",
+    "0-INBOX/temp/TOC-odldan/out-A.tsv",
+    "0-INBOX/temp/TOC-odldan/D-text.txt",
+    "0-INBOX/temp/TOC-odldan/brief.md",
+    "0-INBOX/temp/TOC-odldan/source-snapshot.md",
     "1-SOURCES/Text/འདུལ་བ་སུམ་བརྒྱ་པ།.md",
     "1-SOURCES/Commentaries/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02.md",
     "1-SOURCES/Commentaries/འདུལ་བ་སུམ་བརྒྱ་པ་རྩ་བ་བོད་02.md",
-    "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks",
-    "gemini-scribe/Agent-Sessions",
     "README.md",
-    "gemini-scribe/Scheduled-Tasks/scheduled-tasks-state.json",
     "gemini-scribe/Prompts/example-expert.md",
-    "gemini-scribe/Scheduled-Tasks",
-    "gemini-scribe/Prompts",
-    "gemini-scribe",
     "CLAUDE.md",
-    "4-SYSTEM/Skills/json-to-commentary/scripts/converters/__pycache__/tipitaka_org_atthakatha.cpython-310.pyc",
-    "4-SYSTEM/Skills/json-to-commentary/scripts/converters/tipitaka_org_atthakatha.py",
     "4-SYSTEM/Skills/epub-to-markdown/converters/README.md",
     "4-SYSTEM/Skills/verse-context/SKILL.md",
     "4-SYSTEM/Skills/vault-audit/SKILL.md",
@@ -232,10 +239,6 @@
     "4-SYSTEM/Skills/local-wiki-article/SKILL.md",
     "4-SYSTEM/Skills/json-to-commentary/SKILL.md",
     "4-SYSTEM/Skills/glossary-select/SKILL.md",
-    "4-SYSTEM/Skills/interlinear-gloss/SKILL.md",
-    "4-SYSTEM/Skills/glossary-combine/SKILL.md",
-    "4-SYSTEM/Skills/glossary-extract-raw/SKILL.md",
-    "4-SYSTEM/Skills/format-commentary/SKILL.md",
-    "4-SYSTEM/Skills/format-root-text/SKILL.md"
+    "4-SYSTEM/Skills/interlinear-gloss/SKILL.md"
   ]
 }
