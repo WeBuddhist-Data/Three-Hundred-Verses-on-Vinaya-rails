@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02-transcluded.md",
+                "file": "1-SOURCES/Commentaries/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02-transcluded"
+              "title": "འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02"
             }
           }
         ]
@@ -161,13 +161,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "1-SOURCES/Commentaries/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of README"
+              "title": "Outline"
             }
           },
           {
@@ -179,9 +179,29 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "3de7048883650413",
+            "type": "leaf",
+            "state": {
+              "type": "gemini-agent-view",
+              "state": {},
+              "icon": "sparkles",
+              "title": "Agent Mode"
+            }
+          },
+          {
+            "id": "5c93a06bb9804c61",
+            "type": "leaf",
+            "state": {
+              "type": "footnote-list",
+              "state": {},
+              "icon": "list-ordered",
+              "title": "Footnote list"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -201,12 +221,16 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "e6438c705cd2a842",
+  "active": "1010fdbaeceef62a",
   "lastOpenFiles": [
+    "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02-transcluded.md",
+    "0-INBOX/temp/རྩ་བ་ཕྱེས་པ།/འདུལ་བ་སུམ་བརྒྱ་པ། དུམ་བུ།.md",
+    "0-INBOX/Toc/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 TOC Tree.md",
+    "0-INBOX/Toc",
+    "0-INBOX/temp/རྩ་བ་ཕྱེས་པ།",
     "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 TOC Tree.md",
     "1-SOURCES/Commentaries/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02.md",
     "1-SOURCES/Text/འདུལ་བ་སུམ་བརྒྱ་པ།.md",
-    "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02-transcluded.md",
     "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 TOC notes.md",
     "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 transclusion notes.md",
     "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 transclusion notes.md.tmp.9140.34725161d6f7",
@@ -218,8 +242,6 @@
     "0-INBOX/temp/TX-odldan/4G0OjlbT",
     "0-INBOX/temp/TX-odldan/sDWeI2z7",
     "0-INBOX/temp/TX-odldan/build.pl",
-    "0-INBOX/temp/TX-odldan/review.txt",
-    "0-INBOX/temp/TX-odldan/cuts.tsv",
     "0-INBOX/temp/TX-odldan/root-snapshot.md",
     "0-INBOX/temp/TX-odldan/comm-snapshot.md",
     "0-INBOX/temp/TOC-odldan/brief.md",
@@ -236,8 +258,6 @@
     "4-SYSTEM/Skills/structural-outline-ingest/SKILL.md",
     "4-SYSTEM/Skills/section-summary-combined/SKILL.md",
     "4-SYSTEM/Skills/section-summary-raw/SKILL.md",
-    "4-SYSTEM/Skills/root-text-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/reference-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/property-creator/SKILL.md"
+    "4-SYSTEM/Skills/root-text-frontmatter/SKILL.md"
   ]
 }
