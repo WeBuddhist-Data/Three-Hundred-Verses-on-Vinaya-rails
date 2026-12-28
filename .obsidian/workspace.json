@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/Toc/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 TOC Tree.md",
+                "file": "1-SOURCES/Commentaries/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 TOC Tree"
+              "title": "འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "0-INBOX/Toc/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 TOC Tree.md",
+                "file": "1-SOURCES/Commentaries/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -201,7 +201,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -221,10 +221,10 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "e6438c705cd2a842",
+  "active": "1010fdbaeceef62a",
   "lastOpenFiles": [
-    "1-SOURCES/Commentaries/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02.md",
     "1-SOURCES/Text/འདུལ་བ་སུམ་བརྒྱ་པ།.md",
+    "1-SOURCES/Commentaries/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02.md",
     "0-INBOX/Toc/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02 TOC Tree.md",
     "0-INBOX/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02/འདུལ་བ་སུམ་བརྒྱ་པ་འགྲེལ་བ་འོད་ལྡན་བོད་02-transcluded.md",
     "0-INBOX/temp/རྩ་བ་ཕྱེས་པ།/འདུལ་བ་སུམ་བརྒྱ་པ། དུམ་བུ།.md",
